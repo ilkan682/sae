@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: #0b0b0b;
+  color: #e0e0e0;
+  background-image: url('https://st3.depositphotos.com/9515902/33617/i/450/depositphotos_336178800-stock-photo-black-technology-background-for-web.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+
+.haut-page {
+  float: left;
+  width: 260px;
+  min-height: 100vh;
+  background-color: #111a2b;
+  color: white;
+  padding: 30px 15px 60px 15px;
+  box-shadow: 2px 0 8px #000000;
+  margin-left: -10px;
+  margin-top: 20px;
+  position: relative;
+}
+
+.haut-page .photo {
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  margin: 0 auto 12px auto;
+}
+
+.haut-page .texte-haut-page {
+  text-align: center;
+}
+
+.haut-page .cordonnee {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 20px;
+}
+
+.haut-page a {
+  color: #91c9ff;
+  text-decoration: underline;
+}
+
+
+.principal {
+  margin-left: 260px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+header {
+  background-color: #141414;
+  color: #dcdcdc;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #333;
+  width: 90%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+header h1 {
+  text-align: center;
+  color: #e8e8e8;
+}
+
+nav {
+  width: 90%;
+  max-width: 760px;
+  margin: 8px auto 0 auto;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+nav a {
+  color: #cfe8ff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  margin: 40px auto 20px auto;
+  width: 90%;
+  max-width: 760px;
+  background-color: #1b1b1b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  color: #e0e0e0;
+}
+
+
+.flex-competences {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.flex-competences .bloc {
+  flex: 1 1 30%;
+  min-width: 200px;
+  background: #222;
+  border: 2px solid #004080;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  color: #e0e0e0;
+}
+
+.box-section {
+  background-color: #1b1b1b;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px #000000;
+}
+
+.passions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 12px;
+  margin-top: 12px;
+}
+
+.ty {
+  background: #222;
+  border: 1px solid #004080;
+  border-radius: 10px;
+  padding: 12px;
+  color: #e0e0e0;
+}
+
+
+#loisirs .flex-loisirs {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+#loisirs .loisir {
+  flex: 1 1 30%;
+  min-width: 160px;
+  background: #222;
+  border: 2px solid #004080;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  color: #e0e0e0;
+}
+
+
+section, article, .box-section {
+  margin-bottom: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.box-section + .box-section {
+  margin-top: 14px;
+}
+
+
+.bloc, .ty, #loisirs .loisir ,#projet-terminal, #formation{
+  transition: transform 0.2s ease;
+}
+
+.bloc:hover,
+.ty:hover,
+#formation:hover,
+#projet-terminal:hover,
+#loisirs .loisir:hover {
+  transform: scale(1.05);
+}
+
+
+.lien-github {
+  display: block;
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  margin: 15px auto;
+  text-align: center;
+  background-color: red;
+  color: white;
+  border-radius: 40%;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  border: 2px solid #91c9ff;
+}
+
+.lien-github:hover {
+  transform: scale(1.12);
+  background-color: #1976d2;
+}
+
